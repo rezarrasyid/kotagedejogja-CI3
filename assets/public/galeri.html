@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wisata Sejarah di Kotagede - Lawang Pethuk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #d97706;
+      --bg: #fefcf9;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg);
+      color: var(--primary);
+    }
+
+    .article-wrapper {
+      max-width: 1000px;
+      margin: 70px auto;
+      padding: 40px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .article-wrapper:hover {
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    .article-image {
+      width: 100%;
+      height: 280px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .article-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .article-meta {
+      font-size: 0.95rem;
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .article-content {
+      display: flex;
+      gap: 30px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .article-content .side-image {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .article-content .side-image img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .article-content .text {
+      flex: 2;
+      min-width: 250px;
+    }
+
+    .article-content p {
+      line-height: 1.9;
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+    }
+
+    .article-content p::first-letter {
+      font-size: 140%;
+      font-weight: bold;
+      color: var(--accent);
+    }
+
+    .back-button {
+      margin-top: 40px;
+    }
+
+    .back-button a {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: var(--primary);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: background 0.3s ease;
+    }
+
+    .back-button a:hover {
+      background-color: #1e293b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 10px;
+      font-size: 0.9rem;
+      color: #888;
+      margin-top: 80px;
+    }
+
+    @media (max-width: 768px) {
+      .article-wrapper {
+        padding: 20px;
+      }
+
+      .article-title {
+        font-size: 1.8rem;
+      }
+
+      .article-content {
+        flex-direction: column;
+      }
+
+      .article-content .side-image {
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="article-wrapper">
+    <img src="assets/images/gapura.jpg" alt="Kotagede" class="article-image" />
+    
+    <h1 class="article-title">Wisata Sejarah di Kotagede</h1>
+    <div class="article-meta">10 April 2025 · oleh Admin</div>
+
+    <div class="article-content">
+      <div class="side-image">
+        <img src="assets/images/foto 10.jpg" alt="Kerajinan Kotagede">
+      </div>
+
+      <div class="text">
+        <p>Kotagede merupakan kawasan bersejarah yang dulunya menjadi ibu kota Kesultanan Mataram Islam. Wilayah ini terkenal dengan peninggalan arsitektur khas Jawa, seperti rumah joglo, serta jalan-jalan kecil yang masih mempertahankan suasana tempo dulu.</p>
+        
+        <p>Salah satu daya tarik utama Kotagede adalah kompleks makam raja-raja Mataram dan Masjid Kotagede yang berdiri sejak abad ke-16. Selain itu, pengunjung juga bisa menyaksikan langsung proses pembuatan kerajinan perak yang menjadi ciri khas daerah ini.</p>
+        
+        <p>Bagi para pecinta sejarah dan budaya, menyusuri gang-gang kecil Kotagede akan membawa pengalaman tersendiri. Tidak hanya memanjakan mata, tetapi juga menambah wawasan tentang kejayaan masa lalu Yogyakarta.</p>
+
+        <p>Jangan lupa untuk mampir ke pasar tradisional Kotagede dan mencicipi kuliner khas seperti kipo dan legomoro yang hanya bisa ditemukan di sini!</p>
+      </div>
+    </div>
+
+    <div class="back-button">
+      <a href="artikel.html">← Kembali ke Artikel</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Lawang Pethuk - Kotagede, Yogyakarta. All rights reserved.
+  </footer>
+
+</body>
+</html>
